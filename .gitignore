@@ -1,0 +1,14 @@
+# Ignore compiled binary and archives
+sing-box.exe
+sing-box
+sing-box.zip
+sing-box.tar.gz
+
+# Ignore python cache
+__pycache__/
+*.py[cod]
+
+# Ignore ads files (optional, but user wants to publish result, so maybe keep them?)
+# Usually generated files are ignored, but if this is for distribution, we keep them.
+# ads.json
+# ads.srs
