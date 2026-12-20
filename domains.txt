@@ -57,13 +57,42 @@ pupuapi.com
 volceapplog.com
 ctobsnssdk.com
 toutiaocloud.com
+toutiaocloud.net
 webcast-open.douyin.com
 webcast5-open-hl.douyin.com
 mssdk-bu.bytedance.com
+mssdk.bytedance.com
+mssdk.snssdk.com
 dm.bytedance.com
+dm.toutiao.com
+dm.pstatp.com
 zijieapi.com
 tnc0-alisc1.zijieapi.com
 apmplus.volces.com
+
+# 番茄小说实测 · 监控/日志/广告效果（host_replace 迁移目标一并纳入）
+# 迁移策略：mon.snssdk.com→mon11-misc.fqnovel.com；rtlog→rtlog5-applog.fqnovel.com；
+#           rtlog.zijieapi.com→rtlog5-applog.fqnovel.com
+mon.snssdk.com
+mon11-misc.fqnovel.com
+mon3-misc.fqnovel.com
+mon.toutiao.com
+monsetting.toutiao.com
+applog.snssdk.com
+rtlog.snssdk.com
+rtapplog.snssdk.com
+log.snssdk.com
+rtlog5-applog.fqnovel.com
+rtlog3-applog.fqnovel.com
+log3-applog.fqnovel.com
+log.bytedance.net
+effect.snssdk.com
+efe.snssdk.com
+mcs.snssdk.com
+ib.snssdk.com
+abtest-ch.snssdk.com
+ad-experience.bytedance.com
+lf3-analytics.bytescm.com
 
 # ---------- 03 优量汇 / 腾讯广告 ----------
 gdt.qq.com
