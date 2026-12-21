@@ -49,12 +49,16 @@ SHARED_PATTERNS = [
     # 明确标注的共享 CDN 域名
     "pangolin-x.com", "gromore.com", "mintegral.com", "mintegral.net",
     "mobvista.com", "toponad.com",
+    # 字节 HTTPDNS 服务：解析结果是移动/CDN 调度 IP（如 120.233.65.x），
+    # 与大量正常业务共用；精确硬编码段 101.36.166.16/30 见 STATIC_CIDRS
+    "dig.bdurl.net", "dig.zjurl.cn",
 ]
 
 # 静态补充段：历史验证过的精确广告段，自动解析拿不到时仍保留。
 # (CIDR, 说明)
 STATIC_CIDRS = [
     ("106.75.39.16/28", "美数/1RTB/AdMate 共用段（1rtb.cn/.com/.net、admate.cn、admatex.cn、adxdata.com、atdplus.cn）"),
+    ("101.36.166.16/30", "字节 HTTPDNS 服务 dig.bdurl.net / dig.zjurl.cn 硬编码 IP（TTNet ttnet_http_dns_addr）；同 IP 还承载 tnc3-bjlgy.bytedance.com，误伤极小"),
 ]
 
 # 只解析这些专职广告域名的 IP；共享域名解析出的 IP 一律进注释区。

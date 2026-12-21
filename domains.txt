@@ -85,6 +85,13 @@ log.snssdk.com
 rtlog5-applog.fqnovel.com
 rtlog3-applog.fqnovel.com
 log3-applog.fqnovel.com
+# -hl 机房变体（HAR 实测，与主名平级，后缀匹配覆盖不到）
+mon11-misc-hl.fqnovel.com
+mon3-misc-hl.fqnovel.com
+log0-applog-hl.fqnovel.com
+log3-applog-hl.fqnovel.com
+rtlog5-applog-hl.fqnovel.com
+rtlog3-applog-hl.fqnovel.com
 log.bytedance.net
 effect.snssdk.com
 efe.snssdk.com
@@ -93,6 +100,14 @@ ib.snssdk.com
 abtest-ch.snssdk.com
 ad-experience.bytedance.com
 lf3-analytics.bytescm.com
+
+# ---------- 02b 字节 HTTPDNS 服务（TTNet 绕 DNS 的解析通道）----------
+# 番茄 com.dragon.read.base.http.m#getTTNetServiceDomainMap() -> map.put("httpdns","dig.bdurl.net")
+# 请求：https://<domain>/q?host=<要解析的域名>&aid=1967&p=android&source=tt-ok
+# 返回 {"host":...,"ttl":...,"ips":[...]}；TTNet ttnet_prefer_dns_addr 另有 dig.zjurl.cn。
+# 硬编码兜底 IP 101.36.166.16/30 见 convert_ads.py STATIC_CIDRS（ads-ip.txt A 段）。
+dig.bdurl.net
+dig.zjurl.cn
 
 # ---------- 03 优量汇 / 腾讯广告 ----------
 gdt.qq.com
