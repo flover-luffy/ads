@@ -99,8 +99,11 @@ def resolve_ipv4(domain):
 
 
 def to_cidr(ip):
-    """把单个 IP 归并到 /24（广告服务通常按 C 段分配）。"""
+    """把单个 IP 归并到 /24（广告服务通常按 C 段分配）。
+    跳过内网/保留地址（如 log.bytedance.net 解析到 10.8.7.220），它们不可路由，拦了没意义。"""
     try:
+        if not ipaddress.ip_address(ip).is_global:
+            return None
         return str(ipaddress.ip_network(f"{ip}/24", strict=False))
     except ValueError:
         return None
