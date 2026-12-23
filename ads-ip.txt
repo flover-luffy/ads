@@ -1,6 +1,6 @@
 # ============================================================
 # 广告服务商 IP 段清单 —— 供 passwall / iptables / ipset 使用
-# 由 convert_ads.py 自动生成于 2026-12-21 07:31 UTC
+# 由 convert_ads.py 自动生成于 2026-12-23 19:57 UTC
 # ============================================================
 #
 # ⚠️ 风险提示：
@@ -21,7 +21,7 @@
 103.107.219.0/24	# promotion-partner.kuaishou.com
 106.75.39.0/24	# 1rtb.cn, 1rtb.com, 1rtb.net, admate.cn
 111.13.45.0/24	# mon11-misc-hl.fqnovel.com, mon11-misc.fqnovel.com
-111.132.40.0/24	# image.uczzd.cn
+111.132.32.0/24	# image.uczzd.cn
 111.31.19.0/24	# mon11-misc-hl.fqnovel.com, mon11-misc.fqnovel.com
 111.31.69.0/24	# mon11-misc-hl.fqnovel.com, mon11-misc.fqnovel.com
 111.32.235.0/24	# mon11-misc-hl.fqnovel.com, mon11-misc.fqnovel.com
@@ -35,6 +35,7 @@
 120.220.154.0/24	# p2.d.meituan.net
 120.220.165.0/24	# p2.d.meituan.net
 120.220.166.0/24	# p2.d.meituan.net
+120.222.240.0/24	# gdtimg.com, pgdt.gtimg.cn, ugdtimg.com
 120.255.1.0/24	# aishuttler.com
 120.26.53.0/24	# tuia.cn
 120.48.104.0/24	# adview.cn
@@ -46,8 +47,6 @@
 170.33.12.0/24	# adxdata.cn, gromore.cn
 175.102.184.0/24	# gridsum.com
 180.184.61.0/24	# funmob.cn
-183.201.114.0/24	# gdtimg.com, pgdt.gtimg.cn, ugdtimg.com
-183.204.231.0/24	# ubixai.com
 203.107.60.0/24	# bestadprof.com
 36.155.219.0/24	# peplle.cn
 36.155.231.0/24	# richmob.cn
@@ -75,25 +74,25 @@
 # 103.107.217.0/24	# gdfp.gifshow.com, open.kuaishouzt.com, wlog.kuaishou.com
 # 103.37.152.0/24	# impdsp.meituan.com
 # 104.21.16.0/24	# pangolin-x.com
-# 106.11.40.0/24	# adx-open-service.youku.com
-# 106.11.43.0/24	# yes.youku.com, ykad-data.youku.com, ykad-gateway.youku.com
+# 106.11.40.0/24	# yes.youku.com
+# 106.11.43.0/24	# adx-open-service.youku.com, ykad-data.youku.com, ykad-gateway.youku.com
 # 106.11.45.0/24	# c.sm.cn
-# 111.13.104.0/24	# applog.snssdk.com, csjplatform.com, dm.bytedance.com, dm.pstatp.com
-# 111.13.110.0/24	# applog.snssdk.com, csjplatform.com, dm.bytedance.com, dm.pstatp.com
-# 111.132.33.0/24	# image-ad.sm.cn, lf3-analytics.bytescm.com
-# 111.132.36.0/24	# luimg.baidu.com, mobads-pre-config.cdn.bcebos.com
-# 111.26.255.0/24	# log.snssdk.com
+# 108.177.97.0/24	# googlesyndication.com
+# 111.13.104.0/24	# ad-experience.bytedance.com, applog.snssdk.com, csjplatform.com, dm.bytedance.com
+# 111.13.110.0/24	# ad-experience.bytedance.com, ad.toutiao.com, applog.snssdk.com, csjplatform.com
+# 111.132.36.0/24	# cdn-ad.wtzw.com, luimg.baidu.com, mobads-pre-config.cdn.bcebos.com
+# 111.132.45.0/24	# atanx.alicdn.com, atanx2.alicdn.com, image-ad.sm.cn, lf3-analytics.bytescm.com
 # 111.30.169.0/24	# bugly.qq.com
-# 111.31.114.0/24	# mcs.snssdk.com
 # 111.31.201.0/24	# tdid.m.qq.com
-# 111.32.130.0/24	# atanx.alicdn.com
-# 111.40.179.0/24	# lf-cdn-tos.bytescm.com
-# 111.48.33.0/24	# video-ad.sm.cn
-# 111.6.170.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, rtlog5-applog-hl.fqnovel.com, webcast5-open-hl.douyin.com
+# 111.32.241.0/24	# pingjs.qq.com
+# 111.40.179.0/24	# abtest-ch.snssdk.com, oceanengine.com, pangolin-hl.snssdk.com
+# 111.42.189.0/24	# video-ad.sm.cn
+# 111.43.178.0/24	# mon3-misc.fqnovel.com, mssdk.bytedance.com
+# 111.6.114.0/24	# lf-cdn-tos.bytescm.com
+# 111.6.170.0/24	# apmplus.volces.com, mssdk.snssdk.com, rtlog5-applog.fqnovel.com
 # 111.6.202.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, rtlog5-applog-hl.fqnovel.com, webcast5-open-hl.douyin.com
+# 111.6.203.0/24	# apmplus.volces.com, mssdk.snssdk.com, rtlog5-applog.fqnovel.com
 # 111.6.225.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, rtlog5-applog-hl.fqnovel.com, webcast5-open-hl.douyin.com
-# 111.6.231.0/24	# log.snssdk.com
-# 111.62.31.0/24	# adashx.m.taobao.com
 # 111.62.61.0/24	# partner.uc.cn
 # 111.63.56.0/24	# partner.uc.cn
 # 111.63.96.0/24	# mobads.baidu.com
@@ -102,65 +101,56 @@
 # 112.29.209.0/24	# p3-sign.douyinpic.com
 # 112.34.111.0/24	# hm.baidu.com
 # 112.34.116.0/24	# cpro.baidu.com
-# 112.45.115.0/24	# ad-experience.bytedance.com
+# 112.45.115.0/24	# rtlog.snssdk.com
 # 112.60.14.0/24	# gdt.qq.com
 # 117.144.242.0/24	# e.qq.com
-# 117.147.219.0/24	# dig.bdurl.net
-# 117.161.114.0/24	# adashx.m.taobao.com
-# 120.201.36.0/24	# p3-sign.douyinpic.com
-# 120.221.243.0/24	# cdn-ad.wtzw.com, cpro.baidustatic.com
+# 120.221.243.0/24	# cpro.baidustatic.com
+# 120.221.252.0/24	# pingjs.qq.com
+# 120.232.4.0/24	# pingjs.qq.com
 # 120.232.94.0/24	# p5-ex-gddgtc-sign.douyinpic.com
-# 120.241.69.0/24	# pangolin-lf.snssdk.com, rtapplog.snssdk.com
-# 120.253.253.0/24	# adservice.google.com, doubleclick-cn.net, googlesyndication-cn.com
-# 120.253.255.0/24	# doubleclick.cn
+# 120.240.117.0/24	# dig.bdurl.net
+# 120.253.253.0/24	# googlesyndication-cn.com
+# 120.253.255.0/24	# doubleclick-cn.net, doubleclick.cn, googleadservices.com
+# 121.43.225.0/24	# dns.m.sm.cn
 # 123.57.253.0/24	# umeng.com
 # 13.223.25.0/24	# gromore.com
 # 14.29.101.0/24	# p5-ex-gddgtc-sign.douyinpic.com
 # 140.205.151.0/24	# adashx4yt.m.taobao.com
-# 142.250.157.0/24	# doubleclick.net
-# 142.251.8.0/24	# google-analytics.com
+# 142.251.170.0/24	# doubleclick.net
+# 142.251.8.0/24	# ads.google.com
 # 172.67.165.0/24	# pangolin-x.com
-# 173.194.174.0/24	# ads.google.com
 # 175.178.133.0/24	# beacon.qq.com
 # 18.65.14.0/24	# mintegral.net
-# 183.201.235.0/24	# atanx.alicdn.com
-# 183.201.240.0/24	# ad.toutiao.com, apmplus.volces.com, log.snssdk.com, log3-applog-hl.fqnovel.com
-# 183.201.241.0/24	# ad.toutiao.com, apmplus.volces.com, atanx.alicdn.com, log3-applog-hl.fqnovel.com
-# 183.203.119.0/24	# ad.toutiao.com, apmplus.volces.com, log3-applog-hl.fqnovel.com, rtlog3-applog-hl.fqnovel.com
-# 183.203.120.0/24	# ad.toutiao.com, apmplus.volces.com, atanx.alicdn.com, log.snssdk.com
-# 183.204.245.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, mssdk.snssdk.com, rtlog5-applog-hl.fqnovel.com
+# 183.204.245.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, rtlog5-applog-hl.fqnovel.com, webcast5-open-hl.douyin.com
 # 183.204.40.0/24	# log5-applog.fqnovel.com, mon.snssdk.com, rtlog5-applog-hl.fqnovel.com, webcast5-open-hl.douyin.com
 # 183.236.53.0/24	# p5-ex-gddgtc-sign.douyinpic.com
-# 203.119.174.0/24	# ad.api.3g.youku.com, api.sm.cn, dns.m.sm.cn, log.m.sm.cn
+# 203.119.174.0/24	# ad.api.3g.youku.com, api.sm.cn, log.m.sm.cn, yk-ssp.ad.youku.com
 # 203.119.212.0/24	# tanx.com
-# 203.119.213.0/24	# alimama.com, tanx.com
+# 203.119.213.0/24	# adashx.m.taobao.com, alimama.com, tanx.com
 # 203.119.238.0/24	# alimama.com, tunion-api.m.taobao.com
 # 203.119.252.0/24	# tanx.com
-# 221.179.221.0/24	# abtest-ch.snssdk.com, ad.toutiao.com, apmplus.volces.com, applog.snssdk.com
-# 223.100.33.0/24	# atanx2.alicdn.com
-# 223.106.89.0/24	# app-measurement.com, googleadservices.com
+# 221.179.220.0/24	# ad-experience.bytedance.com, ad.toutiao.com, atanx.alicdn.com, csjplatform.com
+# 223.106.89.0/24	# adservice.google.com, app-measurement.com
+# 223.109.146.0/24	# hc-ssp.sm.cn
 # 223.109.148.0/24	# adashbc.m.taobao.com
-# 23.210.7.0/24	# pangolin16.isnssdk.com
-# 36.131.130.0/24	# p3-sign.douyinpic.com
-# 36.131.141.0/24	# log.snssdk.com
-# 36.143.201.0/24	# adashx.m.taobao.com
+# 23.39.47.0/24	# pangolin16.isnssdk.com
 # 36.143.249.0/24	# ads-union.jd.com, blackhole.m.jd.com, dsp-x.jd.com
-# 36.143.252.0/24	# hc-ssp.sm.cn, huichuan.sm.cn
+# 36.143.252.0/24	# huichuan.sm.cn
 # 36.144.42.0/24	# sofire.baidu.com
 # 36.152.80.0/24	# dsp-x.jd.com
 # 36.155.168.0/24	# union.baidu.com
 # 36.155.169.0/24	# mobads-logs.baidu.com
+# 36.156.81.0/24	# mcs.snssdk.com
 # 39.134.195.0/24	# huichuan-mc.sm.cn
 # 39.136.247.0/24	# huichuan-mc.sm.cn
 # 39.136.87.0/24	# huichuan-mc.sm.cn
 # 39.156.66.0/24	# als.baidu.com, pos.baidu.com, tongji.baidu.com, union.baidu.com
 # 39.156.70.0/24	# bgg.baidu.com
-# 39.174.176.0/24	# pingjs.qq.com
 # 49.233.125.0/24	# fengkongcloud.com
 # 54.222.243.0/24	# mintegral.com, mobvista.com
 # 54.243.117.0/24	# gromore.com
 # 58.63.255.0/24	# p5-ex-gddgtc-sign.douyinpic.com
 # 59.82.39.0/24	# adash.m.taobao.com, adash.ut.taobao.com
-# 64.233.187.0/24	# googlesyndication.com
+# 74.125.204.0/24	# google-analytics.com
 # 8.141.20.0/24	# toponad.com
 

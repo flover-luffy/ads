@@ -25,6 +25,7 @@ SOURCE_FILE = "domains.txt"
 OUTPUT_JSON = "ads.json"
 OUTPUT_SRS = "ads.srs"
 OUTPUT_DNSMASQ = "ads.conf"
+OUTPUT_QX = "ads.qx.list"
 OUTPUT_IP = "ads-ip.txt"
 
 # 共享/高风险域名模式：这些域名的 IP 与其他正常业务共用，
@@ -276,6 +277,15 @@ def main():
         for domain in domains:
             f.write(f"address=/{domain}/\n")
     print(f"Generated {OUTPUT_DNSMASQ} ({len(domains)} entries)")
+
+    # Quantumult X filter_remote / filter_local 规则（与官方 sample.conf 一致的小写语法）
+    with open(OUTPUT_QX, "w", encoding="utf-8") as f:
+        f.write("# TITLE=novel-adblock\n")
+        f.write("# URL=https://github.com/flover-luffy/ads\n")
+        f.write(f"# TOTAL={len(domains)}\n")
+        for domain in domains:
+            f.write(f"host-suffix, {domain}, reject\n")
+    print(f"Generated {OUTPUT_QX} ({len(domains)} entries)")
 
     # 自动解析专职广告域名 -> IP 段清单（供 passwall）
     print("\nResolving IPv4 for ad domains ...")

@@ -30,4 +30,4 @@ jobs:
       uses: stefanzweifel/git-auto-commit-action@v5
       with:
         commit_message: "Auto-update ads rules [skip ci]"
-        file_pattern: 'ads.json ads.srs ads.conf ads-ip.txt'
+        file_pattern: 'ads.json ads.srs ads.conf ads.qx.list ads-ip.txt'
